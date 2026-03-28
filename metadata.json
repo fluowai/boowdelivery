@@ -1,0 +1,8 @@
+{
+  "name": "Boow Delivery",
+  "description": "A comprehensive delivery management platform with real-time order tracking, menu management, and WhatsApp integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
